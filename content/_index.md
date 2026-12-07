@@ -4,6 +4,15 @@ title = 'Welcome!'
 
 Loyal Heights Homeschool Program (LHH) is a community of homeschooling families who gather each week to learn and play. We offer classes and social activities from September to May and a chance for families to play and connect with other homeschoolers. Please join us; we look forward to meeting you!
 
+### Fall / Winter 2026 Hangouts
+
+- Nov 25: Holiday
+- Dec 2: 11 AM - 2 PM - BYO Games @ Third Place Commons, Lake Forest Park
+- Dec 9: 11 AM - 1 PM - TBD
+- Dec 16: 3:45 PM - 5 PM - Lantern Solstice Walk @ Carkeek Park
+- Dec 23: Available
+- Dec 30: Available
+
 ### Upcoming Quarters
 
 - [Fall 2026](/quarters/fall-2026-classes): September 16 - November 18, 2026 (9 weeks, no classes November 11)
