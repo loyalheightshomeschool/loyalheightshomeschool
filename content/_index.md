@@ -8,7 +8,7 @@ Loyal Heights Homeschool Program (LHH) is a community of homeschooling families 
 
 - Nov 25: Holiday
 - Dec 2: 11 AM - 2 PM - BYO Games @ Third Place Commons, Lake Forest Park
-- Dec 9: 11 AM - 1 PM - TBD
+- Dec 9: 11 AM - 1 PM - Arts & Crafts @ Broadview Library
 - Dec 16: 3:45 PM - 5 PM - Lantern Solstice Walk @ Carkeek Park
 - Dec 23: Available
 - Dec 30: Available
